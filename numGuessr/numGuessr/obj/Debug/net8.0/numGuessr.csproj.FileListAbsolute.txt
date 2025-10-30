@@ -1,0 +1,14 @@
+C:\Users\ztopc\source\repos\numGuessr\numGuessr\bin\Debug\net8.0\numGuessr.exe
+C:\Users\ztopc\source\repos\numGuessr\numGuessr\bin\Debug\net8.0\numGuessr.deps.json
+C:\Users\ztopc\source\repos\numGuessr\numGuessr\bin\Debug\net8.0\numGuessr.runtimeconfig.json
+C:\Users\ztopc\source\repos\numGuessr\numGuessr\bin\Debug\net8.0\numGuessr.dll
+C:\Users\ztopc\source\repos\numGuessr\numGuessr\bin\Debug\net8.0\numGuessr.pdb
+C:\Users\ztopc\source\repos\numGuessr\numGuessr\obj\Debug\net8.0\numGuessr.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ztopc\source\repos\numGuessr\numGuessr\obj\Debug\net8.0\numGuessr.AssemblyInfoInputs.cache
+C:\Users\ztopc\source\repos\numGuessr\numGuessr\obj\Debug\net8.0\numGuessr.AssemblyInfo.cs
+C:\Users\ztopc\source\repos\numGuessr\numGuessr\obj\Debug\net8.0\numGuessr.csproj.CoreCompileInputs.cache
+C:\Users\ztopc\source\repos\numGuessr\numGuessr\obj\Debug\net8.0\numGuessr.dll
+C:\Users\ztopc\source\repos\numGuessr\numGuessr\obj\Debug\net8.0\refint\numGuessr.dll
+C:\Users\ztopc\source\repos\numGuessr\numGuessr\obj\Debug\net8.0\numGuessr.pdb
+C:\Users\ztopc\source\repos\numGuessr\numGuessr\obj\Debug\net8.0\numGuessr.genruntimeconfig.cache
+C:\Users\ztopc\source\repos\numGuessr\numGuessr\obj\Debug\net8.0\ref\numGuessr.dll
